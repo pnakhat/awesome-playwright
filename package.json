@@ -1,0 +1,14 @@
+{
+  "name": "awesome-playwright",
+  "private": true,
+  "type": "module",
+  "description": "A curated list of awesome tools, utils and projects using Playwright",
+  "scripts": {
+    "lint": "npx -y awesome-lint@2.3.0 README.md",
+    "validate": "node scripts/validate-readme.mjs README.md",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
